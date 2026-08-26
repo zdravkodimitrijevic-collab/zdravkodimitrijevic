@@ -1,0 +1,504 @@
+/*==========================================================
+  INSPIRATION & PHILOSOPHY
+==========================================================*/
+
+.inspiration-page{
+
+    background:#1b1026;
+    color:#F4F0E8;
+
+}
+
+/*==========================================================
+  HERO
+==========================================================*/
+
+.hero-inspiration{
+
+    position:relative;
+
+    height:92vh;
+
+    overflow:hidden;
+
+}
+
+.hero-inspiration img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    object-position:center center;
+
+}
+.hero-inspiration .hero-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:none;
+
+}
+.hero-overlay h1{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:5.6rem;
+
+    font-weight:500;
+
+    color:white;
+
+    text-shadow:none;
+
+}
+
+
+/*==========================================================
+  INTRO
+==========================================================*/
+
+.intro-quote{
+
+    width:min(760px,90%);
+
+    margin:170px auto 170px;
+
+    text-align:center;
+
+}
+
+.intro-quote p{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:2rem;
+
+    line-height:1.8;
+
+    color:#F2ECE3;
+
+}
+
+/*==========================================================
+  SHARED SECTIONS
+==========================================================*/
+
+.philosophy-row{
+
+    width:min(1180px,92%);
+
+    margin:140px auto 220px;
+
+    display:grid;
+
+    grid-template-columns:480px 1fr;
+
+    gap:90px;
+
+    align-items:center;
+
+}
+
+.row-image{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.row-image img{
+
+    width:100%;
+
+    max-width:470px;
+
+    display:block;
+
+    border-radius:6px;
+
+    box-shadow:
+
+        0 24px 65px rgba(0,0,0,.34);
+
+}
+
+.row-text{
+
+    max-width:560px;
+
+}
+/*==========================================================
+  TYPOGRAPHY
+==========================================================*/
+
+.section-label{
+
+    display:block;
+
+    margin-bottom:42px;
+
+    font-family:'Cormorant SC',serif;
+
+    font-size:.92rem;
+
+    font-weight:500;
+
+    letter-spacing:.60em;
+
+    text-transform:uppercase;
+
+    color:#C8A24C;
+
+}
+
+.row-text p{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:1.42rem;
+
+    line-height:2.05;
+
+    color:#E7DED2;
+
+}
+
+/*==========================================================
+  ART
+==========================================================*/
+
+.art-section{
+
+    width:min(900px,92%);
+
+    margin:0 auto 240px;
+
+    text-align:center;
+
+}
+
+.art-section img{
+
+    width:100%;
+
+    max-width:720px;
+
+    display:block;
+
+    margin:0 auto 85px;
+
+    border-radius:6px;
+
+    box-shadow:
+
+        0 24px 65px rgba(0,0,0,.34);
+
+}
+
+.art-text{
+
+    max-width:520px;
+
+    margin:auto;
+
+}
+
+.art-text blockquote{
+
+    margin-top:35px;
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:2rem;
+
+    line-height:1.6;
+
+    font-style:italic;
+
+    color:#F4F0E8;
+
+}
+
+/*==========================================================
+  HUMANITY
+==========================================================*/
+
+.reverse{
+
+    grid-template-columns:1fr 480px;
+
+}
+
+.reverse .row-text{
+
+    order:1;
+
+    justify-self:start;
+
+}
+
+.reverse .row-image{
+
+    order:2;
+
+}
+
+.reverse .row-image img{
+
+    max-width:420px;
+
+}
+
+/*==========================================================
+  LUXURY
+==========================================================*/
+
+.luxury-section{
+
+    width:min(900px,92%);
+
+    margin:0 auto 200px;
+
+    text-align:center;
+
+}
+
+.luxury-copy{
+
+    max-width:700px;
+
+    margin:0 auto 90px;
+
+}
+
+.luxury-copy p{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:1.42rem;
+
+    line-height:2.05;
+
+    color:#E7DED2;
+
+}
+
+.luxury-image img{
+
+    width:100%;
+
+    max-width:620px;
+
+    display:block;
+
+    margin:0 auto;
+
+    border-radius:6px;
+
+    box-shadow:
+
+        0 24px 65px rgba(0,0,0,.34);
+
+}
+
+.luxury-quote{
+
+    margin-top:95px;
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:3.2rem;
+
+    font-style:italic;
+
+    font-weight:500;
+
+    line-height:1.3;
+
+    color:#C8A24C;
+
+}
+/*==========================================================
+  CLOSING
+==========================================================*/
+
+.closing-section{
+
+    width:min(820px,90%);
+
+    margin:170px auto 130px;
+
+    text-align:center;
+
+}
+
+.closing-thought{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:1.75rem;
+
+    line-height:2;
+
+    color:#DDD6CA;
+
+}
+
+/*==========================================================
+  FOOTER
+==========================================================*/
+
+.site-footer{
+
+    text-align:center;
+
+    padding:70px 0 90px;
+
+}
+
+.footer-logo{
+
+    width:55px;
+
+    margin-bottom:20px;
+
+}
+
+.site-footer p{
+
+    font-size:14px;
+
+    color:#9E9486;
+
+}
+
+/*==========================================================
+  MOBILE
+==========================================================*/
+
+@media(max-width:900px){
+
+.hero-overlay h1{
+
+    font-size:3.4rem;
+
+    text-align:center;
+
+    padding:0 20px;
+
+}
+
+.intro-quote{
+
+    margin:110px auto;
+
+}
+
+.intro-quote p{
+
+    font-size:1.5rem;
+
+}
+
+.philosophy-row{
+
+    grid-template-columns:1fr;
+
+    gap:55px;
+
+    margin-bottom:140px;
+
+}
+
+.reverse{
+
+    grid-template-columns:1fr;
+
+}
+
+.reverse .row-image{
+
+    justify-content:center;
+
+}
+
+.row-image img{
+
+    max-width:380px;
+
+}
+
+.row-text{
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.row-text p{
+
+    font-size:1.18rem;
+
+    line-height:1.9;
+
+}
+
+.art-section{
+
+    margin-bottom:140px;
+
+}
+
+.art-section img{
+
+    width:100%;
+
+    margin-bottom:55px;
+
+}
+
+.art-text blockquote{
+
+    font-size:1.55rem;
+
+}
+
+.luxury-image img{
+
+    width:100%;
+
+}
+
+.luxury-quote{
+
+    font-size:2.2rem;
+
+    margin-top:65px;
+
+}
+
+.closing-section{
+
+    margin:120px auto 90px;
+
+}
+
+.closing-thought{
+
+    font-size:1.35rem;
+
+}
+
+}

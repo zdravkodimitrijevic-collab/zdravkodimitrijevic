@@ -1,0 +1,210 @@
+/* ==========================================
+   HOME PAGE
+========================================== */
+
+body.home{
+
+    background:#1b1026;
+    background-image:url("images/background.png");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:#F4F0E8;
+
+    font-family:'Inter',sans-serif;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+
+}
+
+body.home::before{
+
+    content:"";
+
+    position:fixed;
+    inset:0;
+
+    background:rgba(20,12,28,.38);
+
+    backdrop-filter:blur(.6px);
+
+    z-index:-1;
+
+}
+
+.hero{
+
+    width:min(900px,90%);
+
+    text-align:center;
+
+    animation:fadeUp 1.8s ease;
+
+}
+
+.logo{
+
+    width:220px;
+
+    margin-bottom:45px;
+
+    transition:.5s;
+
+}
+
+.logo:hover{
+
+    transform:scale(1.03);
+
+}
+
+.hero h1{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:4.6rem;
+
+    font-weight:500;
+
+    letter-spacing:.02em;
+
+    margin-bottom:16px;
+
+}
+
+.tagline{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-style:italic;
+
+    font-size:1.45rem;
+
+    color:#d9d0c4;
+
+    margin-bottom:70px;
+
+}
+
+.hero nav{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:34px;
+
+    flex-wrap:wrap;
+
+}
+
+.hero nav a{
+
+    color:#F4F0E8;
+
+    text-decoration:none;
+
+    text-transform:uppercase;
+
+    letter-spacing:.18em;
+
+    font-size:.82rem;
+
+    font-weight:500;
+
+    transition:.35s;
+
+    position:relative;
+
+}
+
+.hero nav a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:1px;
+
+    background:#C8A24C;
+
+    transition:.35s;
+
+}
+
+.hero nav a:hover{
+
+    color:#C8A24C;
+
+}
+
+.hero nav a:hover::after{
+
+    width:100%;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@media(max-width:900px){
+
+.hero h1{
+
+font-size:3.1rem;
+
+}
+
+.logo{
+
+width:170px;
+
+}
+
+.hero nav{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.tagline{
+
+font-size:1.2rem;
+
+margin-bottom:45px;
+
+}
+
+}
